@@ -31,5 +31,21 @@
       "agentic-vla-harness-survey",
       "gpt-api-robot-control-survey"
     ]
+  },
+  {
+    "id": "dexterous",
+    "zh": "灵巧手 · 触觉与操作",
+    "en": "Dexterous hands and tactile manipulation",
+    "slugs": [
+      "dexterous-hand-wisp-rua-survey"
+    ]
+  },
+  {
+    "id": "system12",
+    "zh": "System 1 / System 2 · 具身系统",
+    "en": "System 1 / System 2 embodied systems",
+    "slugs": [
+      "system1-system2-robotics-survey"
+    ]
   }
 ]

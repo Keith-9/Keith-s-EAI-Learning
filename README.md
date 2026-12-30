@@ -10,6 +10,8 @@
 - **世界模型综述**：转载自 Tingde Liu，保留原作者和来源。
 - **声音驱动机器人文献调研**：按声音驱动的动作策略、声音世界模型、声音具身数据集与评测三大类，整理十四篇代表工作，介绍问题、亮点、主框架与适用边界，附原始来源。
 - **[GPT 控制机器人：7 个开源项目](_posts/research/2026-12-15-gpt-api-robot-control-survey.md)**（GPT-6.3 Astra 与 GPT-6 Astra）
+- **[灵巧手研究调研：从触觉闭环到 WISP 与 RUA](_posts/research/2026-12-30-dexterous-hand-wisp-rua-survey.md)**（2025–2026 年灵巧手、触觉、WISP 与 Robot-Use Agent）
+- **[机器人 System 1 / System 2 调研](_posts/research/2026-12-30-system1-system2-robotics-survey.md)**（2025–2026 年分层控制、VLA、WAM 与 Agentic Robotics）
 - 时间线、学习记录和关于页面的框架已建立，后续内容由阅读逐步补充。
 
 正文和参考图保持来源版本；早期背景未删减。后续个人时间线重点限定为 2023 年以来的工作。
